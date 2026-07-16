@@ -1,0 +1,81 @@
+@media only screen and (max-width: 1024px) {
+    .mobile-section span {
+        display: none;
+    }
+
+    .footer-doing {
+        width: 65%;
+    }
+
+    .templates-area {
+        width: 65%;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .mobile-section span {
+        display: block;
+    }
+
+    .button-area {
+        display: none;
+    }
+
+    .child-doing {
+        width: 90%;
+    }
+
+    .templates-area {
+        width: 90%;
+    }
+
+    .templates-img {
+        width: 48%
+    }
+
+    .templates-area img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media only screen and (max-width: 630px) {
+    h1 {
+        font-size: 50px;
+    }
+
+    .overlay-content {
+        top: 10%;
+        
+    }
+
+    .overlay-content a {
+        line-height: 30px;
+        font-size: 30px;
+    }
+    .closebtn{
+        top:30px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+
+    #header-area h1 {
+        font-size: 45px;
+    }
+
+    .templates-area img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media only screen and (max-width: 420px) {
+    #header-area h1 {
+        font-size: 30px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
